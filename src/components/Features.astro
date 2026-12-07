@@ -1,42 +1,62 @@
 ---
 const features = [
   {
-    title: 'Captura inteligente',
-    description: 'Escaneie com o Document Scanner do ML Kit com recorte e correção de perspectiva, ou importe direto da galeria.',
+    tag: 'Captura e OCR',
+    title: 'Scanner com leitura 100% local',
+    description:
+      'Escaneie cupons térmicos com recorte e perspectiva do ML Kit ou importe da galeria. Data e horários são extraídos no aparelho, com aviso automático quando algo precisa de revisão.',
   },
   {
-    title: 'OCR local e preciso',
-    description: 'Reconhecimento de texto on-device para preencher data e horários sem enviar imagens para servidores.',
+    tag: 'Espelho CLT',
+    title: 'PDF completo e planilha CSV',
+    description:
+      'Gere o espelho de conferência com todos os dias do período, intervalo pré-assinalado, tolerância diária, horas extras e faltas/atrasos. Exporte em PDF ou CSV pronto para Excel.',
   },
   {
-    title: 'Cálculo de horas fiel à realidade',
-    description: 'Pareamento entre comprovantes e entre dias, incluindo turnos noturnos. Resumo por período da folha e tela de Insights.',
+    tag: 'Turno noturno',
+    title: 'Adicional noturno e hora reduzida',
+    description:
+      'Pareamento automático na virada da meia-noite, cálculo de horas noturnas (22h–05h com prorrogação após 05h) e apuração da hora noturna reduzida (52m30s).',
   },
   {
-    title: 'Organização sem esforço',
-    description: 'Lista hierárquica por mês, dia ou semana. Busca, filtros, miniaturas e visualizador com zoom.',
+    tag: 'Acompanhamento',
+    title: 'Insights e lembrete por hábito',
+    description:
+      'Painel do período da folha com projeção de fechamento, comparativo entre meses, calendário compacto e lembretes adaptativos baseados na sua rotina real de batidas.',
   },
   {
-    title: 'PDF e backup seguro',
-    description: 'Exporte um ou vários comprovantes em PDF. Crie um backup .ZIP com senha opcional e restaure quando precisar.',
+    tag: 'Controle de dados',
+    title: 'Backup criptografado e exclusão total',
+    description:
+      'Exporte um arquivo .ZIP com comprovantes e histórico protegido por senha opcional para restaurar em outro aparelho, ou apague todos os dados locais em um toque.',
   },
   {
-    title: 'Experiência refinada',
-    description: 'Tema claro/escuro persistente, splash nativa, interface minimalista e fiel à identidade premium do Meu Ponto.',
+    tag: 'Uso diário',
+    title: 'Fluxo rápido e atualizador integrado',
+    description:
+      'Tema claro e escuro persistente, menu lateral de acesso rápido, lançamento manual, ocorrências (falta, folga, atestado, esquecimento) e atualização in-app nos APKs do GitHub.',
   },
 ];
 ---
 <section id="recursos" class="mx-auto max-w-6xl px-6 py-16 sm:py-24">
   <div class="mx-auto flex max-w-3xl flex-col gap-4 text-center">
-    <p class="text-sm uppercase tracking-[0.4em] text-teal-dark">Recursos</p>
-    <h2 class="text-3xl font-semibold tracking-tight text-ink sm:text-4xl">Tudo o que você precisa. Nada que você não precisa.</h2>
-    <p class="text-lg text-ink-soft">Feito para ser rápido, discreto e confiável no dia a dia.</p>
+    <p class="text-sm uppercase tracking-[0.35em] text-teal-dark">Recursos</p>
+    <h2 class="text-3xl font-semibold tracking-tight text-ink sm:text-4xl">
+      Tudo o que você precisa para conferir sua folha.
+    </h2>
+    <p class="text-lg text-ink-soft">
+      Construído para o dia a dia real de quem bate ponto — sem excesso visual nem dependência de internet.
+    </p>
   </div>
-  <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+
+  <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
     {features.map((feature) => (
-      <article class="group relative overflow-hidden rounded-card border border-mist bg-white/80 p-8 shadow-[0_60px_120px_-80px_rgba(17,32,50,0.9)] transition hover:-translate-y-1 hover:border-teal/30">
-        <div class="absolute -right-10 -top-10 h-32 w-32 rounded-full bg-mint/40 blur-3xl transition group-hover:bg-teal/10"></div>
+      <article class="group relative overflow-hidden rounded-card border border-mist bg-white/85 p-7 shadow-[0_40px_90px_-70px_rgba(17,32,50,0.85)] transition hover:-translate-y-1 hover:border-teal/35 motion-reduce:transform-none">
+        <div class="absolute -right-10 -top-10 h-28 w-28 rounded-full bg-mint/45 blur-3xl transition group-hover:bg-teal/15"></div>
         <div class="relative flex flex-col gap-3">
+          <span class="w-fit rounded-pill bg-mint/70 px-3 py-1 text-xs font-medium text-teal-dark">
+            {feature.tag}
+          </span>
           <h3 class="text-xl font-semibold text-ink">{feature.title}</h3>
           <p class="text-base leading-relaxed text-ink-soft">{feature.description}</p>
         </div>

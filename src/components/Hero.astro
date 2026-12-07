@@ -1,40 +1,62 @@
 ---
+const RELEASE_URL = 'https://github.com/eibragaa/meu-ponto-android/releases/latest';
+const BETA_URL = 'https://github.com/eibragaa/meu-ponto-android/releases?q=beta&expanded=true';
+const REPO_URL = 'https://github.com/eibragaa/meu-ponto-android';
 ---
-<section class="relative overflow-hidden">
-  <div class="absolute inset-x-0 top-0 -z-10 h-[680px] bg-gradient-to-b from-mint/40 via-cream to-cream"></div>
-  <div class="mx-auto flex max-w-6xl flex-col items-center gap-10 px-6 pb-20 pt-16 text-center sm:pt-24">
-    <div class="flex items-center gap-3">
-      <img src="/logo.svg" alt="Logo Meu Ponto" class="h-14 w-14" />
-      <div class="text-left">
-        <p class="text-sm uppercase tracking-[0.4em] text-teal-dark">Meu Ponto</p>
-        <p class="text-xs text-ink-soft">Arquivo pessoal de comprovantes</p>
-      </div>
+<header class="relative overflow-hidden">
+  <div class="absolute inset-x-0 top-0 -z-10 h-[720px] bg-gradient-to-b from-mint/45 via-cream to-cream"></div>
+
+  <nav
+    aria-label="Navegação principal"
+    class="mx-auto flex max-w-6xl items-center justify-between px-6 pt-6"
+  >
+    <a href="/" class="flex items-center gap-3 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-teal rounded-lg">
+      <img src="/logo.svg" alt="Logo Meu Ponto" class="h-10 w-10" />
+      <span class="text-base font-semibold tracking-tight text-ink">Meu Ponto</span>
+    </a>
+
+    <div class="hidden items-center gap-7 text-sm font-medium text-ink-soft sm:flex">
+      <a href="#recursos" class="transition hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-teal rounded">Recursos</a>
+      <a href="#privacidade" class="transition hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-teal rounded">Privacidade</a>
+      <a href="#download" class="transition hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-teal rounded">Canais</a>
+      <a href={REPO_URL} class="transition hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-teal rounded">GitHub</a>
     </div>
+  </nav>
+
+  <div class="mx-auto flex max-w-6xl flex-col items-center gap-8 px-6 pb-20 pt-14 text-center sm:pt-20">
+    <p class="inline-flex items-center gap-2 rounded-pill border border-teal/20 bg-white/80 px-4 py-1.5 text-xs font-medium uppercase tracking-[0.22em] text-teal-dark">
+      Android nativo • 100% offline • Conferência CLT
+    </p>
+
     <div class="flex max-w-3xl flex-col gap-6">
       <h1 class="text-4xl font-semibold tracking-tight text-ink sm:text-5xl md:text-6xl">
         Clareza para sua jornada.
       </h1>
-      <p class="text-lg text-ink-soft sm:text-xl">
-        Guarde, organize e reencontre seus comprovantes de ponto com rapidez. Um app nativo, preciso e discreto para manter seu histórico sempre à mão.
+      <p class="text-lg leading-relaxed text-ink-soft sm:text-xl">
+        Digitalize comprovantes térmicos com OCR no próprio aparelho, acompanhe turnos diurnos e noturnos com hora reduzida e gere seu espelho de conferência em PDF ou CSV.
       </p>
-      <div class="flex flex-wrap items-center justify-center gap-4">
+
+      <div class="flex flex-wrap items-center justify-center gap-4 pt-2">
         <a
-          href="https://github.com/eibragaa/meu-ponto-android/releases/latest"
-          class="group inline-flex items-center gap-2 rounded-pill bg-teal px-8 py-3 text-base font-medium text-white shadow-[0_30px_60px_-40px_rgba(21,124,112,1)] transition hover:bg-teal-dark"
+          href={RELEASE_URL}
+          class="group inline-flex items-center gap-2 rounded-pill bg-teal px-7 py-3.5 text-base font-medium text-white shadow-[0_24px_48px_-30px_rgba(21,124,112,0.95)] transition hover:bg-teal-dark focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal"
         >
-          Baixar APK mais recente
-          <svg class="h-4 w-4 transition-transform group-hover:translate-x-1" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+          Baixar versão estável (Release)
+          <svg class="h-4 w-4 transition-transform group-hover:translate-x-1 motion-reduce:transform-none" viewBox="0 0 16 16" fill="none" aria-hidden="true">
             <path d="M6.5 4L10.5 8L6.5 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
           </svg>
         </a>
         <a
-          href="https://github.com/eibragaa/meu-ponto-android"
-          class="inline-flex items-center gap-2 rounded-pill border border-mist px-8 py-3 text-base font-medium text-ink transition hover:border-teal/40 hover:bg-white/60"
+          href={BETA_URL}
+          class="inline-flex items-center gap-2 rounded-pill border border-teal/30 bg-white/80 px-7 py-3.5 text-base font-medium text-teal-dark transition hover:border-teal hover:bg-mint/40 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal"
         >
-          Ver código no GitHub
+          Testar versão Beta (GitHub)
         </a>
       </div>
-      <p class="text-sm text-ink-soft">100% offline • Sem conta • Sem anúncios • Android 8.0+</p>
+
+      <p class="text-sm text-ink-soft">
+        Sem conta • Sem anúncios • Sem nuvem • Android 8.0+
+      </p>
     </div>
   </div>
-</section>
+</header>
