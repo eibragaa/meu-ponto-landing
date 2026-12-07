@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://meu-ponto-android.netlify.app/sitemap.xml

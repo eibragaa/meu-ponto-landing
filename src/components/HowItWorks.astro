@@ -1,0 +1,47 @@
+---
+const steps = [
+  {
+    number: '01',
+    title: 'Capture o comprovante',
+    description:
+      'Aponte a câmera para o cupom térmico, importe da galeria ou lance manualmente. O OCR local lê data e horários sem depender de internet.',
+  },
+  {
+    number: '02',
+    title: 'Revise e acompanhe o período',
+    description:
+      'Se o papel estiver apagado ou a data divergir, o app marca para revisão. Nos Insights você acompanha saldo, turno noturno e projeção de fechamento.',
+  },
+  {
+    number: '03',
+    title: 'Exporte e confira com o RH',
+    description:
+      'No fechamento da folha, gere o Espelho de Conferência em PDF ou CSV (Excel) com todos os dias do período, extras, faltas e hora reduzida.',
+  },
+];
+---
+<section id="como-funciona" class="border-y border-mist bg-white/70">
+  <div class="mx-auto max-w-6xl px-5 py-16 sm:px-6 sm:py-24">
+    <div class="mx-auto flex max-w-3xl flex-col gap-3 text-center">
+      <p class="text-xs font-semibold uppercase tracking-[0.28em] text-teal-dark">Como funciona</p>
+      <h2 class="text-3xl font-semibold tracking-tight text-ink sm:text-4xl">
+        Da foto do cupom ao espelho pronto em três passos.
+      </h2>
+      <p class="text-base leading-relaxed text-ink-soft sm:text-lg">
+        Um fluxo pensado para levar segundos na hora de bater o ponto e economizar horas no fechamento do mês.
+      </p>
+    </div>
+
+    <ol class="mt-12 grid gap-6 md:grid-cols-3">
+      {steps.map((step) => (
+        <li class="flex flex-col gap-4 rounded-card border border-mist bg-cream/60 p-7">
+          <span class="inline-flex h-10 w-10 items-center justify-center rounded-2xl bg-teal text-sm font-semibold text-white">
+            {step.number}
+          </span>
+          <h3 class="text-xl font-semibold text-ink">{step.title}</h3>
+          <p class="text-sm leading-relaxed text-ink-soft sm:text-base">{step.description}</p>
+        </li>
+      ))}
+    </ol>
+  </div>
+</section>

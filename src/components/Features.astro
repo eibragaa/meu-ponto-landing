@@ -5,61 +5,105 @@ const features = [
     title: 'Scanner com leitura 100% local',
     description:
       'Escaneie cupons térmicos com recorte e perspectiva do ML Kit ou importe da galeria. Data e horários são extraídos no aparelho, com aviso automático quando algo precisa de revisão.',
+    icon: 'scan',
   },
   {
     tag: 'Espelho CLT',
     title: 'PDF completo e planilha CSV',
     description:
       'Gere o espelho de conferência com todos os dias do período, intervalo pré-assinalado, tolerância diária, horas extras e faltas/atrasos. Exporte em PDF ou CSV pronto para Excel.',
+    icon: 'file',
   },
   {
     tag: 'Turno noturno',
     title: 'Adicional noturno e hora reduzida',
     description:
       'Pareamento automático na virada da meia-noite, cálculo de horas noturnas (22h–05h com prorrogação após 05h) e apuração da hora noturna reduzida (52m30s).',
+    icon: 'moon',
   },
   {
     tag: 'Acompanhamento',
     title: 'Insights e lembrete por hábito',
     description:
       'Painel do período da folha com projeção de fechamento, comparativo entre meses, calendário compacto e lembretes adaptativos baseados na sua rotina real de batidas.',
+    icon: 'chart',
   },
   {
     tag: 'Controle de dados',
     title: 'Backup criptografado e exclusão total',
     description:
       'Exporte um arquivo .ZIP com comprovantes e histórico protegido por senha opcional para restaurar em outro aparelho, ou apague todos os dados locais em um toque.',
+    icon: 'shield',
   },
   {
     tag: 'Uso diário',
     title: 'Fluxo rápido e atualizador integrado',
     description:
       'Tema claro e escuro persistente, menu lateral de acesso rápido, lançamento manual, ocorrências (falta, folga, atestado, esquecimento) e atualização in-app nos APKs do GitHub.',
+    icon: 'spark',
   },
 ];
 ---
-<section id="recursos" class="mx-auto max-w-6xl px-6 py-16 sm:py-24">
-  <div class="mx-auto flex max-w-3xl flex-col gap-4 text-center">
-    <p class="text-sm uppercase tracking-[0.35em] text-teal-dark">Recursos</p>
+<section id="recursos" class="mx-auto max-w-6xl px-5 py-16 sm:px-6 sm:py-24">
+  <div class="mx-auto flex max-w-3xl flex-col gap-3 text-center">
+    <p class="text-xs font-semibold uppercase tracking-[0.28em] text-teal-dark">Recursos</p>
     <h2 class="text-3xl font-semibold tracking-tight text-ink sm:text-4xl">
       Tudo o que você precisa para conferir sua folha.
     </h2>
-    <p class="text-lg text-ink-soft">
+    <p class="text-base leading-relaxed text-ink-soft sm:text-lg">
       Construído para o dia a dia real de quem bate ponto — sem excesso visual nem dependência de internet.
     </p>
   </div>
 
-  <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+  <div class="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
     {features.map((feature) => (
-      <article class="group relative overflow-hidden rounded-card border border-mist bg-white/85 p-7 shadow-[0_40px_90px_-70px_rgba(17,32,50,0.85)] transition hover:-translate-y-1 hover:border-teal/35 motion-reduce:transform-none">
-        <div class="absolute -right-10 -top-10 h-28 w-28 rounded-full bg-mint/45 blur-3xl transition group-hover:bg-teal/15"></div>
-        <div class="relative flex flex-col gap-3">
-          <span class="w-fit rounded-pill bg-mint/70 px-3 py-1 text-xs font-medium text-teal-dark">
+      <article class="flex flex-col gap-3 rounded-card border border-mist bg-white p-7 transition hover:border-teal/40">
+        <div class="flex items-center justify-between gap-3">
+          <span class="rounded-pill bg-mint/70 px-3 py-1 text-xs font-semibold text-teal-dark">
             {feature.tag}
           </span>
-          <h3 class="text-xl font-semibold text-ink">{feature.title}</h3>
-          <p class="text-base leading-relaxed text-ink-soft">{feature.description}</p>
+          <span class="flex h-9 w-9 items-center justify-center rounded-xl bg-cream text-teal-dark" aria-hidden="true">
+            {feature.icon === 'scan' && (
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2" />
+                <line x1="7" y1="12" x2="17" y2="12" />
+              </svg>
+            )}
+            {feature.icon === 'file' && (
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                <polyline points="14 2 14 8 20 8" />
+                <line x1="8" y1="13" x2="16" y2="13" />
+                <line x1="8" y1="17" x2="13" y2="17" />
+              </svg>
+            )}
+            {feature.icon === 'moon' && (
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+              </svg>
+            )}
+            {feature.icon === 'chart' && (
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="18" y1="20" x2="18" y2="10" />
+                <line x1="12" y1="20" x2="12" y2="4" />
+                <line x1="6" y1="20" x2="6" y2="14" />
+              </svg>
+            )}
+            {feature.icon === 'shield' && (
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              </svg>
+            )}
+            {feature.icon === 'spark' && (
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9" />
+                <polyline points="12 7 12 12 15 15" />
+              </svg>
+            )}
+          </span>
         </div>
+        <h3 class="text-lg font-semibold text-ink sm:text-xl">{feature.title}</h3>
+        <p class="text-sm leading-relaxed text-ink-soft sm:text-base">{feature.description}</p>
       </article>
     ))}
   </div>

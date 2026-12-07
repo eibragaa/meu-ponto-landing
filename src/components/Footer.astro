@@ -2,21 +2,23 @@
 const year = new Date().getFullYear();
 ---
 <footer class="border-t border-mist bg-cream">
-  <div class="mx-auto flex max-w-6xl flex-col gap-6 px-6 py-10 sm:flex-row sm:items-center sm:justify-between">
+  <div class="mx-auto flex max-w-6xl flex-col gap-6 px-5 py-10 sm:px-6 lg:flex-row lg:items-center lg:justify-between">
     <div class="flex items-center gap-3">
-      <img src="/logo.svg" alt="Meu Ponto" class="h-10 w-10" />
+      <img src="/logo.svg" alt="Meu Ponto" width="40" height="40" loading="lazy" class="h-10 w-10 shrink-0" />
       <div>
-        <p class="text-base font-medium text-ink">Meu Ponto</p>
+        <p class="text-base font-semibold text-ink">Meu Ponto</p>
         <p class="text-sm text-ink-soft">Clareza para sua jornada.</p>
       </div>
     </div>
-    <div class="flex flex-wrap items-center gap-5 text-sm text-ink-soft">
-      <a href="https://github.com/eibragaa/meu-ponto-android/releases/latest" class="hover:text-ink">Release</a>
-      <a href="https://github.com/eibragaa/meu-ponto-android/releases?q=beta&expanded=true" class="hover:text-ink">Beta</a>
-      <a href="https://github.com/eibragaa/meu-ponto-android" class="hover:text-ink">Repositório</a>
-      <a href="https://github.com/eibragaa/meu-ponto-android/blob/main/docs/privacy-policy.md" class="hover:text-ink">Privacidade</a>
-      <a href="https://github.com/eibragaa/meu-ponto-android/blob/main/README.md" class="hover:text-ink">Documentação</a>
-    </div>
+
+    <nav aria-label="Links do rodapé" class="flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-ink-soft">
+      <a href="https://github.com/eibragaa/meu-ponto-android/releases/latest" class="inline-flex min-h-[44px] items-center rounded hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal">Release</a>
+      <a href="https://github.com/eibragaa/meu-ponto-android/releases?q=beta&expanded=true" class="inline-flex min-h-[44px] items-center rounded hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal">Beta</a>
+      <a href="https://github.com/eibragaa/meu-ponto-android" class="inline-flex min-h-[44px] items-center rounded hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal">Repositório</a>
+      <a href="https://github.com/eibragaa/meu-ponto-android/blob/main/docs/privacy-policy.md" class="inline-flex min-h-[44px] items-center rounded hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal">Privacidade</a>
+      <a href="https://github.com/eibragaa/meu-ponto-android/blob/main/README.md" class="inline-flex min-h-[44px] items-center rounded hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal">Documentação</a>
+    </nav>
+
     <p class="text-sm text-ink-soft">© {year} Meu Ponto. Conferência pessoal, 100% offline.</p>
   </div>
 </footer>

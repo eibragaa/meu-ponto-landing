@@ -1,0 +1,63 @@
+---
+const faqs = [
+  {
+    q: 'O Meu Ponto substitui o registro oficial de ponto da empresa?',
+    a: 'Não. O app é um arquivo pessoal de conferência para você acompanhar sua jornada e conferir o espelho entregue pelo RH. Os PDFs gerados deixam essa finalidade explícita.',
+  },
+  {
+    q: 'Minhas fotos de comprovante e dados pessoais vão para algum servidor?',
+    a: 'Não. O banco de dados, as imagens e o OCR rodam 100% no seu aparelho. O app não exige login, não exibe anúncios e não envia seus registros para a nuvem.',
+  },
+  {
+    q: 'Qual é a diferença entre a Versão Estável (Release) e a Versão Beta?',
+    a: 'A Versão Estável recebe atualizações consolidadas em ritmo semanal, ideal para o uso diário. A Versão Beta traz novidades antecipadas em validação e pode ser instalada ao lado da versão estável.',
+  },
+  {
+    q: 'Como instalar o APK baixado pelo GitHub com segurança?',
+    a: 'Baixe o arquivo .apk diretamente do repositório oficial no GitHub Releases. Ao abrir o arquivo no Android, autorize a instalação para o navegador ou gerenciador de arquivos. Depois de instalado, o próprio app avisa sobre novas versões.',
+  },
+  {
+    q: 'O cálculo funciona para turno noturno e virada de meia-noite?',
+    a: 'Sim. O app pareia entrada e saída entre dias diferentes, calcula adicional noturno (22h–05h com prorrogação após 05h) e apura automaticamente o ganho da hora noturna reduzida (52m30s).',
+  },
+  {
+    q: 'O que acontece se eu trocar de celular?',
+    a: 'Você pode gerar um backup completo em .ZIP (com senha opcional) diretamente em Configurações e restaurar no aparelho novo quando quiser.',
+  },
+];
+---
+<section id="faq" class="border-t border-mist bg-white/70">
+  <div class="mx-auto max-w-4xl px-5 py-16 sm:px-6 sm:py-24">
+    <div class="mx-auto flex max-w-2xl flex-col gap-3 text-center">
+      <p class="text-xs font-semibold uppercase tracking-[0.28em] text-teal-dark">Dúvidas frequentes</p>
+      <h2 class="text-3xl font-semibold tracking-tight text-ink sm:text-4xl">
+        Respostas diretas antes de instalar.
+      </h2>
+    </div>
+
+    <div class="mt-10 flex flex-col gap-3">
+      {faqs.map((item) => (
+        <details class="group rounded-2xl border border-mist bg-white px-6 py-4 transition open:border-teal/35">
+          <summary class="flex min-h-[44px] cursor-pointer list-none items-center justify-between gap-4 text-left text-base font-semibold text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-teal rounded">
+            <span>{item.q}</span>
+            <svg
+              class="h-5 w-5 shrink-0 text-teal-dark transition-transform group-open:rotate-180 motion-reduce:transform-none"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.75"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <polyline points="6 9 12 15 18 9" />
+            </svg>
+          </summary>
+          <p class="pb-2 pt-2 text-sm leading-relaxed text-ink-soft sm:text-base">
+            {item.a}
+          </p>
+        </details>
+      ))}
+    </div>
+  </div>
+</section>

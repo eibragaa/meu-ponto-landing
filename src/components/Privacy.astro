@@ -1,38 +1,37 @@
 ---
 const PRIVACY_URL = 'https://github.com/eibragaa/meu-ponto-android/blob/main/docs/privacy-policy.md';
 ---
-<section id="privacidade" class="relative overflow-hidden">
-  <div class="absolute inset-x-0 -z-10 h-full bg-gradient-to-b from-cream via-mint/25 to-cream"></div>
-  <div class="mx-auto flex max-w-6xl flex-col gap-12 px-6 py-16 sm:py-24 lg:flex-row lg:items-center">
+<section id="privacidade" class="mx-auto max-w-6xl px-5 py-16 sm:px-6 sm:py-24">
+  <div class="flex flex-col gap-12 lg:flex-row lg:items-center">
     <div class="flex flex-1 flex-col gap-6">
-      <p class="text-sm uppercase tracking-[0.35em] text-teal-dark">Privacidade e LGPD</p>
+      <p class="text-xs font-semibold uppercase tracking-[0.28em] text-teal-dark">Privacidade e LGPD</p>
       <h2 class="text-3xl font-semibold tracking-tight text-ink sm:text-4xl">
         Seus comprovantes ficam com você. Sempre.
       </h2>
-      <p class="text-lg leading-relaxed text-ink-soft">
+      <p class="text-base leading-relaxed text-ink-soft sm:text-lg">
         O Meu Ponto foi desenhado como arquivo pessoal de conferência. Não existe servidor recebendo suas fotos, seu CPF, seu PIS ou seus horários de trabalho.
       </p>
 
       <div class="grid gap-4 sm:grid-cols-2">
-        <div class="rounded-card border border-mist bg-white/85 p-6">
+        <div class="rounded-card border border-mist bg-white p-6">
           <p class="text-base font-semibold text-ink">100% offline no aparelho</p>
           <p class="mt-2 text-sm leading-relaxed text-ink-soft">
             Banco Room, imagens e OCR rodam localmente. Nada é enviado para nuvem de terceiros.
           </p>
         </div>
-        <div class="rounded-card border border-mist bg-white/85 p-6">
+        <div class="rounded-card border border-mist bg-white p-6">
           <p class="text-base font-semibold text-ink">Sem conta nem anúncios</p>
           <p class="mt-2 text-sm leading-relaxed text-ink-soft">
             Sem cadastro, sem rastreadores de publicidade e sem coleta silenciosa de dados pessoais.
           </p>
         </div>
-        <div class="rounded-card border border-mist bg-white/85 p-6">
+        <div class="rounded-card border border-mist bg-white p-6">
           <p class="text-base font-semibold text-ink">Fora do backup automático</p>
           <p class="mt-2 text-sm leading-relaxed text-ink-soft">
             Bloqueado do Auto Backup do Android. Só sai do celular quando você exporta um .ZIP.
           </p>
         </div>
-        <div class="rounded-card border border-mist bg-white/85 p-6">
+        <div class="rounded-card border border-mist bg-white p-6">
           <p class="text-base font-semibold text-ink">Conferência pessoal</p>
           <p class="mt-2 text-sm leading-relaxed text-ink-soft">
             Espelho em PDF e CSV voltado para conferência individual — não substitui o registro oficial do empregador.
@@ -42,57 +41,56 @@ const PRIVACY_URL = 'https://github.com/eibragaa/meu-ponto-android/blob/main/doc
 
       <a
         href={PRIVACY_URL}
-        class="w-fit text-base font-medium text-teal transition hover:text-teal-dark focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-teal rounded"
+        class="inline-flex min-h-[44px] w-fit items-center rounded text-base font-semibold text-teal-dark transition hover:text-teal focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-teal"
       >
         Ler política de privacidade →
       </a>
     </div>
 
-    <div class="relative flex flex-1 justify-center">
-      <div class="absolute -z-10 h-80 w-80 rounded-full bg-teal/15 blur-[120px]"></div>
+    <div class="flex flex-1 justify-center">
       <aside
         aria-label="Exemplo ilustrativo do resumo de jornada no Meu Ponto"
-        class="relative flex w-full max-w-[360px] flex-col gap-5 rounded-[32px] border border-mist bg-white/95 p-7 shadow-[0_70px_130px_-90px_rgba(11,92,83,0.95)]"
+        class="flex w-full max-w-[360px] flex-col gap-5 rounded-[32px] border border-mist bg-white p-7 shadow-sm"
       >
         <div class="flex items-center justify-between border-b border-mist pb-4">
           <div class="flex items-center gap-3">
-            <img src="/logo.svg" alt="Meu Ponto" class="h-9 w-9" />
+            <img src="/logo.svg" alt="Meu Ponto" width="36" height="36" loading="lazy" class="h-9 w-9 shrink-0" />
             <div>
               <p class="text-sm font-semibold text-ink">Espelho de Conferência</p>
               <p class="text-xs text-ink-soft">Período 05/11 a 05/12</p>
             </div>
           </div>
-          <span class="rounded-pill bg-mint px-2.5 py-1 text-[11px] font-medium text-teal-dark">
+          <span class="rounded-pill bg-mint px-2.5 py-1 text-xs font-semibold text-teal-dark">
             Local
           </span>
         </div>
 
         <div class="rounded-2xl bg-mint/55 p-5">
-          <p class="text-xs font-medium uppercase tracking-[0.18em] text-teal-dark">Horas trabalhadas</p>
-          <div class="mt-1 flex items-baseline justify-between">
+          <p class="text-xs font-semibold uppercase tracking-[0.16em] text-teal-dark">Horas trabalhadas</p>
+          <div class="mt-1 flex items-baseline justify-between gap-2">
             <p class="text-3xl font-semibold tracking-tight text-ink">176h20</p>
-            <span class="text-xs font-medium text-teal-dark">+02h10 extras</span>
+            <span class="text-xs font-semibold text-teal-dark">+02h10 extras</span>
           </div>
           <p class="mt-2 text-xs text-ink-soft">Turno 22:55 – 06:55 • Intervalo 1h</p>
         </div>
 
         <div class="grid grid-cols-2 gap-3 text-left">
           <div class="rounded-2xl border border-mist bg-cream/70 p-3.5">
-            <p class="text-[11px] text-ink-soft">Adicional noturno</p>
+            <p class="text-xs text-ink-soft">Adicional noturno</p>
             <p class="mt-1 text-base font-semibold text-ink">154h00</p>
           </div>
           <div class="rounded-2xl border border-mist bg-cream/70 p-3.5">
-            <p class="text-[11px] text-ink-soft">Redução 52m30s</p>
+            <p class="text-xs text-ink-soft">Redução 52m30s</p>
             <p class="mt-1 text-base font-semibold text-ink">+22h00</p>
           </div>
         </div>
 
         <div class="flex items-center justify-between rounded-2xl border border-mist px-4 py-3 text-xs">
           <span class="text-ink-soft">Exportação pronta</span>
-          <span class="font-medium text-teal-dark">PDF + CSV (Excel)</span>
+          <span class="font-semibold text-teal-dark">PDF + CSV (Excel)</span>
         </div>
 
-        <p class="text-center text-[11px] text-ink-soft">
+        <p class="text-center text-xs text-ink-soft">
           Exemplo ilustrativo • 100% processado no aparelho
         </p>
       </aside>

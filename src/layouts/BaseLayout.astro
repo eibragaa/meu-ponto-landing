@@ -4,14 +4,34 @@ import '../styles/global.css';
 interface Props {
   title?: string;
   description?: string;
+  noindex?: boolean;
 }
 
 const {
   title = 'Meu Ponto — Clareza para sua jornada',
   description = 'App Android nativo para digitalizar comprovantes de ponto, calcular horas CLT e turno noturno e exportar espelho em PDF ou CSV. 100% offline, sem conta e sem anúncios.',
+  noindex = false,
 } = Astro.props;
 
-const siteUrl = 'https://meu-ponto.netlify.app';
+const siteUrl = 'https://meu-ponto-android.netlify.app';
+const canonicalUrl = new URL(Astro.url.pathname, siteUrl).toString();
+
+const softwareSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'SoftwareApplication',
+  name: 'Meu Ponto',
+  operatingSystem: 'Android 8.0+',
+  applicationCategory: 'BusinessApplication',
+  inLanguage: 'pt-BR',
+  description,
+  url: siteUrl,
+  downloadUrl: 'https://github.com/eibragaa/meu-ponto-android/releases/latest',
+  offers: {
+    '@type': 'Offer',
+    price: '0',
+    priceCurrency: 'BRL',
+  },
+};
 ---
 <!DOCTYPE html>
 <html lang="pt-BR">
@@ -20,9 +40,13 @@ const siteUrl = 'https://meu-ponto.netlify.app';
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     <meta name="description" content={description} />
+    <meta name="theme-color" content="#157C70" />
+    {noindex && <meta name="robots" content="noindex, follow" />}
+    <link rel="canonical" href={canonicalUrl} />
     <link rel="icon" type="image/svg+xml" href="/logo.svg" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content={siteUrl} />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:url" content={canonicalUrl} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:image" content={`${siteUrl}/logo.svg`} />
@@ -30,8 +54,15 @@ const siteUrl = 'https://meu-ponto.netlify.app';
     <meta property="twitter:title" content={title} />
     <meta property="twitter:description" content={description} />
     <meta property="twitter:image" content={`${siteUrl}/logo.svg`} />
+    <script type="application/ld+json" set:html={JSON.stringify(softwareSchema)} />
   </head>
   <body>
+    <a
+      href="#conteudo"
+      class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-pill focus:bg-teal focus:px-5 focus:py-3 focus:text-sm focus:font-semibold focus:text-white focus:shadow-lg"
+    >
+      Pular para o conteúdo principal
+    </a>
     <slot />
   </body>
 </html>

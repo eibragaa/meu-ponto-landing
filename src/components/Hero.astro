@@ -3,52 +3,63 @@ const RELEASE_URL = 'https://github.com/eibragaa/meu-ponto-android/releases/late
 const BETA_URL = 'https://github.com/eibragaa/meu-ponto-android/releases?q=beta&expanded=true';
 const REPO_URL = 'https://github.com/eibragaa/meu-ponto-android';
 ---
-<header class="relative overflow-hidden">
-  <div class="absolute inset-x-0 top-0 -z-10 h-[720px] bg-gradient-to-b from-mint/45 via-cream to-cream"></div>
-
+<div class="sticky top-0 z-40 border-b border-mist bg-cream/95 backdrop-blur-sm">
   <nav
     aria-label="Navegação principal"
-    class="mx-auto flex max-w-6xl items-center justify-between px-6 pt-6"
+    class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-5 py-3 sm:px-6"
   >
-    <a href="/" class="flex items-center gap-3 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-teal rounded-lg">
-      <img src="/logo.svg" alt="Logo Meu Ponto" class="h-10 w-10" />
+    <a
+      href="/"
+      class="inline-flex min-h-[44px] items-center gap-2.5 rounded-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal"
+    >
+      <img src="/logo.svg" alt="Logo Meu Ponto" width="36" height="36" class="h-9 w-9 shrink-0" />
       <span class="text-base font-semibold tracking-tight text-ink">Meu Ponto</span>
     </a>
 
-    <div class="hidden items-center gap-7 text-sm font-medium text-ink-soft sm:flex">
-      <a href="#recursos" class="transition hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-teal rounded">Recursos</a>
-      <a href="#privacidade" class="transition hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-teal rounded">Privacidade</a>
-      <a href="#download" class="transition hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-teal rounded">Canais</a>
-      <a href={REPO_URL} class="transition hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-teal rounded">GitHub</a>
+    <div class="hidden items-center gap-6 text-sm font-medium text-ink-soft md:flex">
+      <a href="#recursos" class="inline-flex min-h-[44px] items-center rounded px-1 transition hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal">Recursos</a>
+      <a href="#como-funciona" class="inline-flex min-h-[44px] items-center rounded px-1 transition hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal">Como funciona</a>
+      <a href="#privacidade" class="inline-flex min-h-[44px] items-center rounded px-1 transition hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal">Privacidade</a>
+      <a href="#faq" class="inline-flex min-h-[44px] items-center rounded px-1 transition hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal">Dúvidas</a>
+      <a href={REPO_URL} class="inline-flex min-h-[44px] items-center rounded px-1 transition hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal">GitHub</a>
     </div>
-  </nav>
 
-  <div class="mx-auto flex max-w-6xl flex-col items-center gap-8 px-6 pb-20 pt-14 text-center sm:pt-20">
-    <p class="inline-flex items-center gap-2 rounded-pill border border-teal/20 bg-white/80 px-4 py-1.5 text-xs font-medium uppercase tracking-[0.22em] text-teal-dark">
+    <a
+      href="#download"
+      class="inline-flex min-h-[44px] items-center justify-center rounded-pill bg-teal px-5 py-2 text-sm font-semibold text-white transition hover:bg-teal-dark active:scale-[0.99] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal motion-reduce:transform-none"
+    >
+      Baixar APK
+    </a>
+  </nav>
+</div>
+
+<header class="relative overflow-hidden border-b border-mist/70 bg-gradient-to-b from-mint/35 via-cream to-cream">
+  <div class="mx-auto flex max-w-5xl flex-col items-center gap-7 px-5 pb-16 pt-12 text-center sm:px-6 sm:pb-20 sm:pt-16">
+    <p class="inline-flex items-center gap-2 rounded-pill border border-teal/25 bg-white px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.18em] text-teal-dark">
       Android nativo • 100% offline • Conferência CLT
     </p>
 
-    <div class="flex max-w-3xl flex-col gap-6">
-      <h1 class="text-4xl font-semibold tracking-tight text-ink sm:text-5xl md:text-6xl">
+    <div class="flex max-w-3xl flex-col gap-5">
+      <h1 class="text-4xl font-semibold leading-[1.1] tracking-tight text-ink sm:text-5xl md:text-6xl">
         Clareza para sua jornada.
       </h1>
-      <p class="text-lg leading-relaxed text-ink-soft sm:text-xl">
+      <p class="text-base leading-relaxed text-ink-soft sm:text-xl">
         Digitalize comprovantes térmicos com OCR no próprio aparelho, acompanhe turnos diurnos e noturnos com hora reduzida e gere seu espelho de conferência em PDF ou CSV.
       </p>
 
-      <div class="flex flex-wrap items-center justify-center gap-4 pt-2">
+      <div class="flex flex-col items-stretch justify-center gap-3 pt-2 sm:flex-row sm:flex-wrap sm:items-center sm:gap-4">
         <a
           href={RELEASE_URL}
-          class="group inline-flex items-center gap-2 rounded-pill bg-teal px-7 py-3.5 text-base font-medium text-white shadow-[0_24px_48px_-30px_rgba(21,124,112,0.95)] transition hover:bg-teal-dark focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal"
+          class="group inline-flex min-h-[48px] items-center justify-center gap-2 rounded-pill bg-teal px-7 py-3 text-base font-semibold text-white shadow-sm transition hover:bg-teal-dark active:scale-[0.99] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal motion-reduce:transform-none"
         >
           Baixar versão estável (Release)
-          <svg class="h-4 w-4 transition-transform group-hover:translate-x-1 motion-reduce:transform-none" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-            <path d="M6.5 4L10.5 8L6.5 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+          <svg class="h-4 w-4 shrink-0 transition-transform group-hover:translate-x-0.5 motion-reduce:transform-none" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M6 3.5L10.5 8L6 12.5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
           </svg>
         </a>
         <a
           href={BETA_URL}
-          class="inline-flex items-center gap-2 rounded-pill border border-teal/30 bg-white/80 px-7 py-3.5 text-base font-medium text-teal-dark transition hover:border-teal hover:bg-mint/40 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal"
+          class="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-pill border border-teal/35 bg-white px-7 py-3 text-base font-semibold text-teal-dark transition hover:border-teal hover:bg-mint/35 active:scale-[0.99] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal motion-reduce:transform-none"
         >
           Testar versão Beta (GitHub)
         </a>

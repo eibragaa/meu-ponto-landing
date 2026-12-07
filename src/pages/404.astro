@@ -1,0 +1,37 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Footer from '../components/Footer.astro';
+
+const RELEASE_URL = 'https://github.com/eibragaa/meu-ponto-android/releases/latest';
+---
+<BaseLayout
+  title="Página não encontrada — Meu Ponto"
+  description="O endereço solicitado não foi encontrado. Volte para a página inicial do Meu Ponto ou baixe a versão mais recente para Android."
+  noindex={true}
+>
+  <main id="conteudo" class="mx-auto flex min-h-[75vh] max-w-3xl flex-col items-center justify-center gap-6 px-6 py-20 text-center">
+    <img src="/logo.svg" alt="Logo Meu Ponto" width="56" height="56" class="h-14 w-14" />
+    <p class="text-xs font-semibold uppercase tracking-[0.28em] text-teal-dark">Erro 404</p>
+    <h1 class="text-3xl font-semibold tracking-tight text-ink sm:text-4xl">
+      Esta página não foi encontrada.
+    </h1>
+    <p class="max-w-xl text-base leading-relaxed text-ink-soft">
+      O link pode ter mudado ou sido digitado incorretamente. Você pode voltar para a página inicial ou ir direto para o download da versão estável.
+    </p>
+    <div class="flex flex-wrap items-center justify-center gap-4 pt-2">
+      <a
+        href="/"
+        class="inline-flex min-h-[44px] items-center justify-center rounded-pill bg-teal px-7 py-3 text-sm font-semibold text-white transition hover:bg-teal-dark focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal"
+      >
+        Voltar ao início
+      </a>
+      <a
+        href={RELEASE_URL}
+        class="inline-flex min-h-[44px] items-center justify-center rounded-pill border border-teal/30 bg-white px-7 py-3 text-sm font-semibold text-teal-dark transition hover:border-teal hover:bg-mint/40 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal"
+      >
+        Ir para GitHub Release
+      </a>
+    </div>
+  </main>
+  <Footer />
+</BaseLayout>
